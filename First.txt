@@ -1,1 +1,2 @@
 This is the first file in Git Branch.
+This is the second line of next branch.
